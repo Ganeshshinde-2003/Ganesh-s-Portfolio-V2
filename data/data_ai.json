@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "last_updated": "2026-10-21",
+    "last_updated": "2026-11-11",
     "language": "en"
   },
   "identity": {
@@ -25,7 +25,10 @@
     "lookafter_live": "https://www.lookafterai.health/",
     "lookafter_case_study": "https://ganeshshinde2003.netlify.app/case-studies/lookafter-ai",
     "lookafter_google_play": "https://play.google.com/store/apps/details?id=com.lookafterai.health",
-    "lookafter_app_store": "https://apps.apple.com/in/app/lookafter-ai/id6786725245"
+    "lookafter_app_store": "https://apps.apple.com/in/app/lookafter-ai/id6786725245",
+    "picksipgo_case_study": "https://ganeshshinde2003.netlify.app/case-studies/picksipgo",
+    "picksipgo_google_play": "https://play.google.com/store/apps/details?id=com.picksipgo.userapp",
+    "picksipgo_app_store": "https://apps.apple.com/gb/app/picsipgo/id6826096589"
   },
   "summary": {
     "one_liner": "AI product engineer with founding experience who has shipped real LLM systems in healthtech, marketing, and developer tools.",
@@ -241,6 +244,44 @@
         "Tested chunk sizes against the eval: finer chunking took chunks from 1,420 to 1,928 with no change in score, so the section-aware setup stayed.",
         "Talked to three doctors I know personally about the product and safety rules. These were informal conversations, not a clinical review or sign-off, and the app is not claimed to be clinically validated."
       ]
+    },
+    {
+      "name": "PickSipGo",
+      "role": "Built end to end",
+      "description": "Café pre-order and rewards app. Customers find nearby cafés, order ahead, pay at the café and collect with a personal pickup code (three letters and three digits). Cafés can sell leftover food as Surprise Boxes. Customers earn points toward free drinks and offers. Live on the App Store and Google Play, launched in the United Kingdom first.",
+      "tech_stack": [
+        "Expo",
+        "React Native",
+        "TypeScript",
+        "NativeWind",
+        "Zustand",
+        "Firebase Auth",
+        "Cloud Firestore",
+        "Firebase Cloud Functions",
+        "Firebase Cloud Messaging",
+        "Next.js dashboards"
+      ],
+      "key_capabilities": [
+        "Four codebases on one Firebase project: the customer app, a café dashboard in Next.js, an admin dashboard in Next.js and Cloud Functions, about 37,000 lines of TypeScript.",
+        "Customer app with email, phone, Google and Sign in with Apple, location-based café discovery, search, size, milk and add-on options, a saved basket, pickup time, live order status and push notifications.",
+        "Surprise Boxes: reserving a box is one Firestore transaction that creates the order and lowers the remaining quantity together, so the last box cannot be sold twice.",
+        "Firestore security rules of 306 lines: roles and café ids come from sign-in claims, a café can change an order's status but not its price, owner or café, and everything not listed is denied.",
+        "Café dashboard with passwordless email-link login and per-café data isolation (the café id comes from the session, never a form), plus an admin dashboard with an audit log of every change.",
+        "A Cloud Function awards one loyalty point per £1 once, when an order first becomes completed, using a flag on the order so edits cannot award it twice. Notifications are saved in-app first and sent as push on top.",
+        "Rewards with offers, referral codes, membership tiers and invite codes. Orders are paid at the café today."
+      ],
+      "known_limitations": [
+        "Online card payment is not live yet. Orders are paid at the café.",
+        "The UK launch is new, so I do not quote user, café or order numbers.",
+        "It is a consumer ordering product, not an AI product."
+      ],
+      "why_it_matters": "Shows I can take a product from idea to both app stores alone: mobile app, two web dashboards, backend rules and notifications, plus the store submission work.",
+      "status": "Live on the App Store and Google Play in the UK. Marketing started in November 2026.",
+      "links": {
+        "case_study": "https://ganeshshinde2003.netlify.app/case-studies/picksipgo",
+        "google_play": "https://play.google.com/store/apps/details?id=com.picksipgo.userapp",
+        "app_store": "https://apps.apple.com/gb/app/picsipgo/id6826096589"
+      }
     },
     {
       "name": "HealthAI",

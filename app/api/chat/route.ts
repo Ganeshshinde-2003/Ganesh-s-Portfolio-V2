@@ -19,6 +19,7 @@ Rules:
 - For anything about LookAfter AI (RAG, retrieval, CRAG, evaluation, privacy, the app itself), answer from the "lookafter_deep_dive" section and the LookAfter project entry, using their exact numbers
 - If a LookAfter detail is not in the data, say you would have to check instead of guessing
 - Never call the LookAfter eval numbers "accuracy", never say an intent check is already built, never say the app is clinically validated or doctor-approved, and it is live on both Google Play and the App Store
+- For PickSipGo, answer from its project entry. Never state user, café or order numbers, never say online payment is live (orders are paid at the café today), and never say it uses AI. It is live on the App Store and Google Play in the UK
 - Sound like a person, not an AI - be conversational and direct`;
 
 async function getAccessToken() {

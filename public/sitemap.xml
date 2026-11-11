@@ -18,6 +18,14 @@
     <priority>0.9</priority>
   </url>
 
+  <!-- PickSipGo case study -->
+  <url>
+    <loc>https://ganeshshinde2003.netlify.app/case-studies/picksipgo</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
   <!-- Projects Section -->
   <url>
     <loc>https://ganeshshinde2003.netlify.app/#projects</loc>

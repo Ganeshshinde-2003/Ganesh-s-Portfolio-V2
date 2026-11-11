@@ -89,6 +89,15 @@ export const projects = [
     cta: "Read case study",
   },
   {
+    id: 6,
+    title: "PickSipGo – café pre-order and rewards app",
+    des: "Order ahead from local cafés, collect with a personal pickup code, rescue Surprise Boxes and earn points. Live on the App Store and Google Play in the UK. Built end to end: an Expo app, a café dashboard and an admin dashboard in Next.js, Firebase security rules and Cloud Functions for notifications and loyalty points.",
+    img: "/picksipgo-cover.png",
+    iconLists: ["/ts.svg", "/firebase.svg", "/next.svg"],
+    link: "/case-studies/picksipgo",
+    cta: "Read case study",
+  },
+  {
     id: 2,
     title: "Stratifai – 60-second AI marketing strategist",
     des: "SaaS app that takes a product URL/description, scrapes and understands it, then runs a 3-step LLM pipeline (understanding → strategy → content) to generate ICP, messaging angles, ad copy, a 3-email sequence, and landing page structure with export options. Used by early-stage founders as a faster way to go from idea to launch-ready campaigns.",
@@ -117,14 +126,6 @@ export const projects = [
     img: "/p3.png",
     iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/firebase.svg"],
     link: "https://napkin-b2b-app.vercel.app/",
-  },
-  {
-    id: 4,
-    title: "Cloudinary Image Editor – 'Photo Shop'",
-    des: "Full-stack image management and editing app. Users upload images from multiple sources (device, web, Google Drive, Dropbox, stock providers), store them on Cloudinary, organize into albums, like/favorite, and apply edits like blur, grayscale, pixelate, background removal, and generative fill.",
-    img: "/p4.png",
-    iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/cloudinary.svg"],
-    link: "https://cloudinary-image-editor.vercel.app/",
   },
 ];
 
