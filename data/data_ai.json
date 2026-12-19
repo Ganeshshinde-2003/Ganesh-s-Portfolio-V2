@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "last_updated": "2026-11-11",
+    "last_updated": "2026-12-19",
     "language": "en"
   },
   "identity": {
@@ -28,11 +28,15 @@
     "lookafter_app_store": "https://apps.apple.com/in/app/lookafter-ai/id6786725245",
     "picksipgo_case_study": "https://ganeshshinde2003.netlify.app/case-studies/picksipgo",
     "picksipgo_google_play": "https://play.google.com/store/apps/details?id=com.picksipgo.userapp",
-    "picksipgo_app_store": "https://apps.apple.com/gb/app/picsipgo/id6826096589"
+    "picksipgo_app_store": "https://apps.apple.com/gb/app/picsipgo/id6826096589",
+    "wsupmate_website": "https://www.heywsup.life",
+    "wsupmate_case_study": "https://ganeshshinde2003.netlify.app/case-studies/wsupmate",
+    "wsupmate_google_play": "https://play.google.com/store/apps/details?id=com.lookafter.wsup.prod",
+    "wsupmate_app_store": "https://apps.apple.com/us/app/wsupmate/id6825712555"
   },
   "summary": {
-    "one_liner": "AI product engineer with founding experience who has shipped real LLM systems in healthtech, marketing, and developer tools.",
-    "short_bio": "Ganesh Shinde is an AI product engineer based in Bengaluru, India, with founding startup experience at Bewell and production ownership at Black Duck. His strength is owning features end-to-end—from product thinking and AI system design to frontend Polish, backend flows, and deployment. He works primarily with React, Next.js, and TypeScript on the frontend, and has built multiple AI systems using Gemini, Vertex AI, prompt pipelines, structured JSON outputs, and document analysis workflows. He excels in startup environments, ships user-facing products, and contributes across product strategy, AI architecture, full-stack development, testing, and internal tooling.",
+    "one_liner": "AI product engineer who has shipped LLM agents and RAG systems in healthtech and developer tools, and three apps live on both app stores.",
+    "short_bio": "Ganesh Shinde is an AI product engineer based in Bengaluru, India, with 3+ years of experience. At Black Duck he owns the Python AI agents across the software lifecycle, the GitLab integration and the AI-assistant plugin. At Bewell he was the founding engineer and built the Flutter app, the React admin panel, Napkin and the AI health pipeline on his own. He has shipped LookAfter AI, W'supMate and PickSipGo, all live on Google Play and the App Store. He works in Python and TypeScript, with React, Next.js and React Native on the front end, and has built LLM systems on Gemini and Vertex AI, retrieval with evals, and webhook-driven agents. He likes startup teams where he owns a feature from product idea to production.",
     "work_style": "Execution-focused, product-minded, comfortable in messy startup environments, prefers high ownership and direct feedback over safe corporate paths."
   },
   "family": {
@@ -75,20 +79,17 @@
   "work_history": [
     {
       "company": "Black Duck",
-      "role": "Software Engineer (Frontend & CI/CD Systems)",
+      "role": "Software Engineer (Developer Tools & CI/CD)",
       "type": "Full-time",
       "start_date": "2025-11-01",
       "end_date": null,
       "location": "Bengaluru, India (Hybrid)",
       "highlights": [
-        "Contributes to an integration platform connecting SCMs (GitHub, GitLab, Bitbucket, Azure) with automated security scanning workflows.",
-        "Owned the GitLab integration end-to-end, including UI development, workflow logic, and system-level understanding despite being one of the junior engineers.",
-        "Built features that let users select repositories and scan types and automatically generate and inject CI/CD pipeline YAML into repositories.",
-        "Went beyond frontend by learning backend flows, SCM integrations, and CI/CD execution pipelines to deliver end-to-end functionality.",
-        "Identified a limitation in GitLab CI/CD where a single script cannot run across different runner environments (Linux/Windows) and designed dynamic OS-based pipeline generation.",
-        "Actively debugged and resolved production issues, improving stability and user experience.",
-        "Increased frontend test coverage from ~21.7% to ~90.4% by writing extensive test cases.",
-        "Contributed to internal developer tooling such as Bridge CLI and learned broader system architecture."
+        "Owns the Python AI agents across the software lifecycle: a requirements agent that turns epics into Jira tickets, and an implementation agent that writes the code and opens a pull request.",
+        "Built the backbone of the AI-assistant plugin: a CLI that installs into assistants like Claude Code with a slash command, so developers run security scans from inside their assistant.",
+        "Owns the GitLab integration end to end: users pick repositories and scan types in the UI, and the product writes the CI/CD configs into those repos, with pipelines for Linux or Windows runners.",
+        "Raised frontend test coverage from 21.7% to 90.4% across a multi-product (9+) platform, with unit and integration suites that verify every release.",
+        "Works on internal developer tooling such as Bridge CLI and debugs production issues across the platform."
       ]
     },
     {
@@ -99,25 +100,22 @@
       "end_date": "2025-10-31",
       "location": "Remote (San Francisco-based startup)",
       "highlights": [
-        "Built and scaled an AI-powered health analysis platform from 0→1 as a founding engineer.",
-        "Designed and implemented LLM-based systems (Gemini + Vertex AI) to convert unstructured health data into structured JSON insights.",
-        "Built two major AI systems: health report analysis and monthly health insights from user logs and activity.",
-        "Engineered multi-step prompt pipelines to handle large inputs and generate large structured outputs.",
-        "Developed an automated reporting system converting AI outputs into structured PDF reports, reducing manual report time from 2–5 days to under 30 seconds.",
-        "Implemented HIPAA-aware architecture using Vertex AI to handle sensitive healthcare data securely.",
-        "Led R&D on LLM reliability, prompt design, and real-world AI system behavior.",
-        "Built and optimized the Bewell mobile app (Flutter) and admin panel (React), reducing app size from ~35MB to ~14.6MB."
+        "Built an AI health analysis platform from 0 to 1 as founding engineer, and was the sole owner of the Flutter app, the React admin panel, Napkin (a B2B ordering SaaS), the Python backend and the AI features.",
+        "Built a HIPAA-aware LLM pipeline on Gemini and Vertex AI that turns health reports of about 60K tokens into structured JSON, with validation and fallbacks that check every output before users see it.",
+        "Cut report turnaround from 2-5 days to 30-60 seconds with an automated reporting system that turns AI output into PDF reports.",
+        "Led R&D on LLM reliability and prompt design.",
+        "Cut the Bewell app size from about 35MB to about 14.6MB."
       ]
     },
     {
-      "company": "Bewell - Internship",
+      "company": "Bewell",
       "role": "AI & Frontend Engineer",
       "type": "Internship",
       "start_date": "2024-11-01",
       "end_date": "2025-04-30",
       "location": "Remote",
       "highlights": [
-        "Built the Bewell mobile app from scratch and launched beta on Play Store and App Store.",
+        "Built the Bewell mobile app from scratch in Flutter and launched the beta on Google Play and the App Store.",
         "Integrated AI-powered features using Gemini for personalized health insights.",
         "Developed a React-based admin panel for handling large datasets and workflows.",
         "Improved app performance, UX, and scalability.",
@@ -244,6 +242,41 @@
         "Tested chunk sizes against the eval: finer chunking took chunks from 1,420 to 1,928 with no change in score, so the section-aware setup stayed.",
         "Talked to three doctors I know personally about the product and safety rules. These were informal conversations, not a clinical review or sign-off, and the app is not claimed to be clinically validated."
       ]
+    },
+    {
+      "name": "W'supMate",
+      "role": "Built the mobile app, backend, X bot, website and event-finding agent",
+      "description": "Meetup app with 200+ users, live on Google Play and the App Store. People post what they want to do in one line, such as 'padel after work', and the app matches them with someone nearby who wants the same thing. When two people both say yes, a chat opens and they sort out the time and place. It launched first for students and early-career people in one Indian city, 18 and over only. Product direction and the matcher design came from the founding team.",
+      "tech_stack": [
+        "Expo",
+        "React Native",
+        "NativeWind",
+        "TypeScript",
+        "Firebase Cloud Functions",
+        "Firestore",
+        "Cloud Tasks",
+        "Vertex AI",
+        "Next.js",
+        "Vitest"
+      ],
+      "key_capabilities": [
+        "Mobile app for iOS and Android with plans, matching, chat, maps, communities, push notifications, reports and blocking.",
+        "Backend on Firebase Cloud Functions and Firestore with 95 test files.",
+        "Production X bot: DM onboarding as a fixed state machine in code (the model only rewords replies, and a reword that loses a code, email, number or name is swapped for fixed text), encrypted X Chat support, and posts and replies drafted by a model that go live only after a person approves them. 96 test files and about 450 unit tests.",
+        "Model memory: each scripted line is reworded 3 times, saved, then reused, so 1,000 people saying hi cost 3 model calls in a test with fakes.",
+        "Webhook handling with signature checks, retries, dedupe per event and claim-before-post so nothing posts twice.",
+        "Safety: 18 and over gate, plans on harmful topics turned away, at most 5 live plans per person, reports with tickets, blocking and read-only closed rooms.",
+        "Next.js website and a team dashboard for app-update control and support tickets, plus a Python and Streamlit listing agent that drafts outreach for a person to send."
+      ],
+      "known_limitations": "Say 200+ users only. Never state per-store splits, retention, match counts or revenue. The backend is Firebase, not Convex.",
+      "why_it_matters": "Shows I can take a consumer mobile product to both app stores and own the app, the backend, a production bot and the tooling around it.",
+      "status": "Live on Google Play and the App Store with 200+ users.",
+      "links": {
+        "website": "https://www.heywsup.life",
+        "case_study": "https://ganeshshinde2003.netlify.app/case-studies/wsupmate",
+        "google_play": "https://play.google.com/store/apps/details?id=com.lookafter.wsup.prod",
+        "app_store": "https://apps.apple.com/us/app/wsupmate/id6825712555"
+      }
     },
     {
       "name": "PickSipGo",
@@ -443,7 +476,7 @@
     {
       "name": "Bewell AI Health Platform",
       "role": "Founding AI & Full Stack Engineer",
-      "description": "AI-powered health platform for Bewell that converts unstructured health data into structured insights and automated PDF reports.",
+      "description": "AI-powered health platform for Bewell that converts unstructured health data into structured insights and automated PDF reports. Report turnaround went from 2-5 days to 30-60 seconds.",
       "tech_stack": [
         "Google Gemini",
         "Google Vertex AI",
@@ -459,7 +492,7 @@
         "Automated PDF report generation from AI outputs.",
         "HIPAA-aware architecture on Vertex AI for handling sensitive PHI.",
         "Bewell mobile app (Flutter) and React admin panel built and optimized.",
-        "Mobile app size reduced from ~35 MB to ~14.6 MB (~60% improvement)."
+        "Mobile app size reduced from about 35 MB to about 14.6 MB."
       ],
       "why_it_matters": "Real-world startup experience as a founding engineer, owning AI features, product architecture and performance for a healthtech product.",
       "status": "Production (company internal)",
@@ -496,24 +529,26 @@
       }
     },
     {
-      "name": "Black Duck SCM & CI/CD Integration",
-      "role": "Software Engineer (Frontend & CI/CD Systems)",
-      "description": "Security integration platform at Black Duck that connects SCMs (GitHub, GitLab, Bitbucket, Azure) with automated security scanning workflows and CI/CD pipeline generation.",
+      "name": "Black Duck AI Agents, GitLab Integration and CI/CD",
+      "role": "Software Engineer (Developer Tools & CI/CD)",
+      "description": "Developer-tools work at Black Duck: Python AI agents across the software lifecycle, an AI-assistant plugin for running security scans from inside Claude Code, and an integration that connects SCMs (GitHub, GitLab, Bitbucket, Azure) with automated scanning and CI/CD pipeline generation.",
       "tech_stack": [
+        "Python",
+        "AI agents",
+        "Jira",
         "React",
         "TypeScript",
         "SCM APIs (GitLab, GitHub, Bitbucket, Azure)",
         "CI/CD YAML generation",
         "Internal CLI tooling",
-        "Testing frameworks (for high coverage)"
+        "Claude Code plugin"
       ],
       "key_capabilities": [
-        "Owned GitLab integration end-to-end, including UI and workflow logic.",
-        "Built repository and scan-type selection flows that auto-generate CI/CD YAML pipelines.",
-        "Designed dynamic OS-based pipeline generation for Linux and Windows runners.",
-        "Investigated SCM behaviors and CI/CD limitations to inform product decisions.",
-        "Increased frontend test coverage from ~21.7% to ~90.4%.",
-        "Actively debugged and resolved production issues across a multi-product environment."
+        "Owns the Python AI agents: a requirements agent turns epics into Jira tickets and an implementation agent writes code and opens a pull request.",
+        "Built the AI-assistant plugin backbone, a CLI that installs into assistants like Claude Code with a slash command for security scans.",
+        "Owns the GitLab integration end to end, including repository and scan-type selection and generated CI/CD pipelines for Linux and Windows runners.",
+        "Raised frontend test coverage from 21.7% to 90.4%.",
+        "Debugs production issues across a multi-product (9+) environment."
       ],
       "why_it_matters": "Demonstrates ownership in a complex CI/CD and security product, with real production impact, system-level understanding and serious testing discipline.",
       "status": "Production (company internal)",
@@ -544,13 +579,12 @@
     },
     {
       "name": "Napkiin (B2B Buyer–Seller Platform)",
-      "role": "Creator",
+      "role": "Built solo at Bewell",
       "description": "B2B platform for buyers and sellers (e.g. alcohol brands and retail shops) that centralizes product ordering and communication, including orders placed by email.",
       "tech_stack": [
-        "Likely: Next.js / React (frontend)",
-        "Backend API (Node/Express or similar)",
-        "Database (e.g. PostgreSQL / MongoDB)",
-        "Email integration (SMTP/API like SendGrid, Postmark, etc.)"
+        "Next.js",
+        "TypeScript",
+        "Firebase"
       ],
       "key_capabilities": [
         "Separate onboarding flows for buyers and sellers.",
@@ -580,18 +614,27 @@
       "CSS",
       "Responsive design",
       "Performance optimization",
-      "Animation (GSAP)"
+      "Animation (GSAP)",
+      "React Native",
+      "Expo"
     ],
     "backend": [
+      "Python (FastAPI)",
       "Node.js",
       "API design",
-      "Firebase",
+      "Firebase (Cloud Functions, Firestore)",
+      "Cloud Tasks",
+      "Webhooks and queues",
       "Basic CI/CD pipelines",
       "SCM integrations (GitHub, GitLab, Bitbucket, Azure)",
       "YAML pipeline generation",
       "Production debugging"
     ],
     "ai_llm": [
+      "Python AI agents",
+      "Agent state machines and tool calling",
+      "RAG with hybrid retrieval and CRAG grading",
+      "Evals (97.6% hit@1 on a 41-question set for LookAfter)",
       "LLM application development",
       "Prompt engineering",
       "Multi-step AI workflows",
@@ -606,7 +649,7 @@
     "other": [
       "Flutter",
       "Dart",
-      "Python (project-level)",
+      "Python (FastAPI, agents)",
       "MongoDB",
       "MySQL",
       "Electron",
@@ -637,9 +680,10 @@
   "qa_guidelines": {
     "tone": "Confident, clear, and factual. Not arrogant, not self-deprecating. Startup/engineering-minded.",
     "when_answering_about_experience": [
-      "Do not exaggerate seniority. Ganesh is early-career but with strong startup exposure.",
-      "Emphasize Bewell, Black Duck, HealthAI, and Stratifai as the strongest proof.",
-      "Mention deployed, real systems rather than only tutorials or toy projects."
+      "Do not exaggerate seniority. Ganesh has 3+ years, counting internships, with strong startup exposure.",
+      "Emphasize LookAfter AI, W'supMate, PickSipGo, Black Duck and Bewell as the strongest proof. HealthAI and Stratifai are smaller side projects.",
+      "Mention deployed, real systems rather than only tutorials or toy projects.",
+      "For W'supMate say 200+ users and live on Google Play and the App Store. Never claim retention, match or revenue numbers."
     ],
     "when_answering_about_roles": [
       "Say Ganesh is best aligned with AI startup product engineer / early engineer roles rather than only 'frontend developer'.",
