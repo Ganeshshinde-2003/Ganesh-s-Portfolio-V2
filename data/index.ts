@@ -3,6 +3,7 @@ export const navItems = [
   { name: "Projects", link: "#projects" },
   { name: "Testimonials", link: "#testimonials" },
   { name: "Contact", link: "#contact" },
+  { name: "Resume", link: "/resume.pdf" },
 ];
 
 export const heroContent = {
@@ -22,7 +23,7 @@ export const gridItems = [
     className: "lg:col-span-3 md:col-span-6 md:row-span-4 lg:min-h-[60vh]",
     imgClassName: "w-full h-full",
     titleClassName: "justify-end",
-    img: "/b1.svg",
+    img: "/lookafter-hero.png",
     spareImg: "",
   },
   {
@@ -98,6 +99,15 @@ export const projects = [
     cta: "Read case study",
   },
   {
+    id: 7,
+    title: "W'supMate – meetup app with matching and chat",
+    des: "Meetup app for India with 200+ users, live on Google Play and the App Store. People post what they want to do, a matcher pairs them with someone in their city, and they move from chat to meeting in person. I worked across the stack: an Expo app, a TypeScript backend on Firebase, a Next.js website and an X bot whose posts go live only after a human approves them.",
+    img: "/wsup-cover.png",
+    iconLists: ["/ts.svg", "/next.svg", "/python.svg"],
+    link: "/case-studies/wsupmate",
+    cta: "Read case study",
+  },
+  {
     id: 2,
     title: "Stratifai – 60-second AI marketing strategist",
     des: "SaaS app that takes a product URL/description, scrapes and understands it, then runs a 3-step LLM pipeline (understanding → strategy → content) to generate ICP, messaging angles, ad copy, a 3-email sequence, and landing page structure with export options. Used by early-stage founders as a faster way to go from idea to launch-ready campaigns.",
@@ -112,20 +122,20 @@ export const projects = [
     link: "https://stratifai-3znf.vercel.app/",
   },
   {
-    id: 1,
-    title: "HealthAI – AI-powered health report pipeline",
-    des: "End-to-end health analysis platform using Vertex AI (Gemini) that ingests lab PDFs/CSVs and health assessments, runs multi-step analysis, and outputs structured JSON plus human-readable reports. Reduced manual report creation from 2–5 days to under a minute.",
-    img: "/p1.png",
-    iconLists: ["/python.svg", "/gemini.svg", "/vertexai.svg"],
-    link: "https://healthai-by-ganesh-shinde.streamlit.app/",
-  },
-  {
     id: 3,
     title: "Napkin – B2B ordering & communication platform",
     des: "B2B platform for suppliers and buyers (e.g., alcohol brands and retail shops) to manage orders and communication in one place. Supports in-app ordering plus an email-to-chat bridge where each seller gets a dedicated email, and all email orders/messages are surfaced as chat threads inside the product.",
     img: "/p3.png",
     iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/firebase.svg"],
     link: "https://napkin-b2b-app.vercel.app/",
+  },
+  {
+    id: 1,
+    title: "HealthAI – AI-powered health report pipeline",
+    des: "End-to-end health analysis platform using Vertex AI (Gemini) that ingests lab PDFs/CSVs and health assessments, runs multi-step analysis, and outputs structured JSON plus human-readable reports. Reduced manual report creation from 2–5 days to under a minute.",
+    img: "/p1.png",
+    iconLists: ["/python.svg", "/gemini.svg", "/vertexai.svg"],
+    link: "https://healthai-by-ganesh-shinde.streamlit.app/",
   },
 ];
 
@@ -203,10 +213,10 @@ export const companies = [
 export const workExperience = [
   {
     id: 1,
-    title: "Software Engineer (Frontend & CI/CD Systems)",
+    title: "Software Engineer, Developer Tools & CI/CD",
     company: "Black Duck",
     period: "Nov 2025 – Present · Bengaluru · Hybrid",
-    desc: "Building features for an integration platform that connects SCMs (GitHub, GitLab, Bitbucket, Azure) with automated security scanning workflows. Own GitLab integration end-to-end, including UI, workflow logic, and dynamic OS-aware CI/CD YAML generation across different runners and regularly debug production issues in a 9+ product environment.",
+    desc: "I own the Python AI agents across the SDLC: a requirements agent that turns epics into Jira tickets and an implementation agent that writes the code and opens a pull request. I built the backbone of the AI-assistant plugin that runs security scans from inside Claude Code, and I own the GitLab integration end to end, including dynamic CI/CD pipeline generation for Linux and Windows runners. I also raised test coverage from 21.7% to 90.4%.",
     className: "md:col-span-2",
     thumbnail: "/exp1.svg",
   },
@@ -215,16 +225,16 @@ export const workExperience = [
     title: "Founding AI & Full-Stack Engineer",
     company: "Bewell",
     period: "May 2025 – Oct 2025 · Remote (SF-based startup)",
-    desc: "Built and scaled an AI-powered health analysis platform from 0→1, designing LLM systems on Gemini/Vertex AI to convert unstructured health data into structured insights and automated reports.",
+    desc: "Built an AI health analysis platform from 0→1 as founding engineer. On my own I built the Flutter app, the React admin panel, Napkin (a B2B ordering SaaS on Next.js, TypeScript and Firebase), the Python backend and the LLM features on Gemini and Vertex AI. An automated reporting system cut report turnaround from 2-5 days to 30-60 seconds.",
     className: "md:col-span-2",
     thumbnail: "/exp2.svg",
   },
   {
     id: 3,
     title: "AI & Frontend Engineer",
-    company: "Bewell - Internship",
+    company: "Bewell",
     period: "Nov 2024 – Apr 2025 · Remote",
-    desc: "Built the Bewell mobile app from scratch and launched beta on Play Store and App Store, integrating AI-powered health insights and React-based admin tools.",
+    desc: "Built the Bewell mobile app from scratch in Flutter and launched the beta on Google Play and the App Store, with Gemini-powered health insights and a React admin panel. Cut the app size from 35MB to 14.6MB.",
     className: "md:col-span-1",
     thumbnail: "/exp3.svg",
   },
